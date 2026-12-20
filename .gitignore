@@ -1,0 +1,21 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+
+# Node packages and build output
+**/node_modules/
+**/dist/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Downloaded YOLO model weights and generated results
+*.pt
+runs/
+
+# Generated processed image
+dog_processed.jpg
